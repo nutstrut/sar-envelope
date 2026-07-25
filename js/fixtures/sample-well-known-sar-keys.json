@@ -1,0 +1,38 @@
+{
+  "keys": [
+    {
+      "kid": "sar-prod-ed25519-01",
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "n0OM0xBI3wCfJW4_PwUY8zy4yFEArOJQGnqS9CnEfX8",
+      "created": "2026-02-14T04:13:26.619025Z"
+    },
+    {
+      "kid": "sar-prod-ed25519-02",
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "2a_BEldn8DHwfU-Gi3QmYbIZ6TB0mBn6HrXTA6BHAgI",
+      "created": "2026-03-20T20:00:00Z"
+    },
+    {
+      "kid": "sar-prod-ed25519-03",
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "2a_BEldn8DHwfU-Gi3QmYbIZ6TB0mBn6HrXTA6BHAgI",
+      "created": "2026-04-10T18:41:58Z"
+    },
+    {
+      "kid": "sar-prod-ed25519-05",
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "alg": "Ed25519",
+      "x": "7vTEtEbGFdoExgfjWpQAiHRRJVQoIHLAY4XXvy1xMGc",
+      "public_key_hex": "eef4c4b446c615da04c607e35a94008874512554282072c06385d7bf2d713067",
+      "use": "sar_settlement_witness_signing",
+      "purpose": "Signs settlement-witness SAR receipts only; not delivery, payment, access, release, or finality.",
+      "status": "reserved",
+      "not_before": "2026-07-09T00:00:00Z",
+      "note": "Loader-compatible (PKCS8 PEM via SAR_ED25519_PRIVATE_KEY_FILE) replacement for the unusable sar-prod-ed25519-04 custody artifact. Present in runtime trust root /home/ubuntu/sar-keys.json with x + public_key_hex. Not active until proof-of-signing and separate activation approval."
+    }
+  ]
+}

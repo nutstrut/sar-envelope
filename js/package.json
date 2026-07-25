@@ -1,0 +1,37 @@
+{
+  "name": "sar-envelope",
+  "version": "0.1.0",
+  "description": "Portable SAR (Settlement Attestation Receipt) v0.1 envelope primitives: JCS canonicalization, receipt ID derivation, Ed25519 signature-input construction, and .well-known/sar-keys.json key discovery.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=19.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/fixtures.test.js"
+  },
+  "keywords": [
+    "sar",
+    "jcs",
+    "rfc8785",
+    "canonicalization",
+    "ed25519",
+    "receipts"
+  ],
+  "license": "MIT",
+  "homepage": "https://defaultverifier.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nutstrut/sar-envelope.git",
+    "directory": "js"
+  },
+  "dependencies": {
+    "canonicalize": "^2.1.0"
+  }
+}
