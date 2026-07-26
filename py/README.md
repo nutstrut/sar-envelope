@@ -78,7 +78,7 @@ https://github.com/nutstrut/sar-envelope/tree/main/py/fixtures
 ## Scope and versioning
 
 Implements **SAR v0.1**, portable six-field signed-core profile only.
-Pre-1.0 (`0.1.0`): the API may change before a 1.0 release. This package
+Pre-1.0 (`0.1.1`): the API may change before a 1.0 release. This package
 computes canonical bytes, receipt IDs, and signature input deterministically
 from data you supply — it does not itself authenticate a producer's
 identity, prove human authority over an action, or provide any

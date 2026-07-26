@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sar-envelope"
-version = "0.1.0"
+version = "0.1.1"
 description = "Portable SAR (Settlement Attestation Receipt) v0.1 envelope primitives: JCS canonicalization, receipt ID derivation, Ed25519 signature-input construction, and .well-known/sar-keys.json key discovery."
 readme = "README.md"
 requires-python = ">=3.8"
@@ -25,7 +25,6 @@ classifiers = [
 ]
 dependencies = [
     "jcs>=0.2.1",
-    "cryptography>=3.4",
 ]
 
 [project.urls]
